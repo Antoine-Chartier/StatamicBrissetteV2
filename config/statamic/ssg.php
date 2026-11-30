@@ -38,9 +38,11 @@ return [
     |
     */
 
-    'copy' => [
-        public_path('build') => 'build',
-    ],
+'copy' => [
+    public_path('build') => 'build',
+    public_path('assets') => 'assets',
+    public_path('favicon.ico') => 'favicon.ico',
+],
 
     'symlinks' => [
         // public_path('build') => 'build',
